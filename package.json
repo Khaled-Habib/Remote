@@ -1,0 +1,26 @@
+{
+  "name": "remote-control-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "workspaces": [
+    "server",
+    "agent",
+    "controller"
+  ],
+  "private": true,
+  "scripts": {
+    "start:server": "npm --workspace server start",
+    "start:agent": "SIGNALING_URL=ws://localhost:8080 npm --workspace agent start",
+    "start:controller": "SIGNALING_URL=ws://localhost:8080 npm --workspace controller start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "workspaces": [
+    "server",
+    "agent",
+    "controller"
+  ]
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Controller</title>
+    <style>
+      body { font-family: -apple-system, system-ui, Arial; margin: 16px; }
+      video { width: 100%; background: #000; }
+      .row { margin: 8px 0; }
+      input { font-size: 16px; padding: 6px 8px; width: 160px; }
+    </style>
+  </head>
+  <body>
+    <h2>Personal Laptop Controller</h2>
+    <div class="row">
+      Enter code: <input id="code" placeholder="e.g. ABC123" />
+      <button id="connect">Connect</button>
+    </div>
+    <div class="row">Status: <span id="status">idle</span></div>
+    <video id="remote" autoplay playsinline></video>
+    <script src="renderer.js"></script>
+  </body>
+  </html>
+
+
